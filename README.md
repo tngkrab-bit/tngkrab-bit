@@ -92,3 +92,10 @@ Good analytics begins not only with accurate data, but also with the right quest
 This project is licensed under the **MIT License**.
 See the `LICENSE` file for more information.
 
+## Featured Project
+
+### Marketing Insight Report Pipeline
+An open-source Python pipeline for marketing campaign analysis and AI-assisted insight reporting.
+
+[View Project](https://github.com/tngkrab-bit/marketing-insight-report-pipeline)
+
